@@ -1,0 +1,48 @@
+body {
+  background-color: #f7f9fc;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.title {
+  font-weight: 700;
+  color: #007bff;
+  text-align: center;
+}
+
+#series-table {
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  padding: 20px;
+}
+
+table {
+  margin-top: 10px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+thead th {
+  background-color: #343a40 !important;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+tbody tr {
+  transition: all 0.2s ease;
+}
+
+tbody tr:hover {
+  background-color: #e9f3ff !important;
+  cursor: pointer;
+}
+
+.seasons-average {
+  font-weight: bold;
+  color: #333;
+  margin-top: 15px;
+  padding: 10px;
+  background: #f0f4ff;
+  border-left: 5px solid #007bff;
+  border-radius: 5px;
+}
